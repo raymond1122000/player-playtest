@@ -1,0 +1,4 @@
+interface:
+  display_name: "Player Playtest"
+  short_description: "Play a game, rate the experience and prioritize fixes"
+  default_prompt: "Use $player-playtest to play my prototype, score it and give me a focused next patch."
